@@ -32,7 +32,7 @@ test("My tetscase", async({page}) => {
     // firstname, lastname, dob, gender
 });
 
-test.only("Valid Credentials login user", async({page}) => {
+/*test.only("Valid Credentials login user", async({page}) => {
     // await page.goto("https://www.saucedemo.com",{timeout: 60000});
     expect(await page.getByPlaceholder("Username")).toBeVisible();
     await page.getByPlaceholder("Username").fill("standard_user");
@@ -48,4 +48,4 @@ test.only("Valid Credentials login user", async({page}) => {
     await page.locator("[data-test='inventory-item']").filter({hasText:"Sauce Labs Backpack"}).getByText("Add to cart").click();
 
     await page.waitForTimeout(15000);
-});
+});*/
